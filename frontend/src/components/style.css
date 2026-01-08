@@ -1,0 +1,236 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Smooth Transitions */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo h1 {
+    margin: 0;
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #f11506;
+}
+
+.menu-toggle {
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-left: 15px;
+    font-size: 1.5em;
+    color: #f11506;
+}
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: auto;
+    min-width: 80px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 3px;
+    padding: 4px 8px;
+    font-size: 0.8em;
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    white-space: nowrap;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Navigation Drawer */
+.nav-drawer {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.nav-drawer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-drawer ul li {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-drawer ul li a {
+    display: flex;
+    align-items: center;
+    color: #333;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.nav-drawer ul li a i {
+    margin-right: 10px;
+}
+
+.nav-drawer ul li a:hover {
+    background-color: #f9f9f9;
+}
+
+.show-nav-drawer {
+    right: 0;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.file-upload {
+    position: relative;
+    text-align: center;
+}
+
+.file-upload label {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 1em;
+    background-color: #f11506;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.file-upload label:hover {
+    background-color: #d90000;
+    transform: scale(1.05);
+}
+
+.file-upload input[type="file"] {
+    display: none;
+}
+
+/* Form Section */
+.form-section {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-section h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-section label {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.form-section input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-section input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.form-section button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    background-color: #007bff;
+    transition: all 0.3s ease;
+}
+
+.form-section button:hover {
+    background-color: #0056b3;
+}
+
+.form-section p {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.form-section p a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.form-section p a:hover {
+    text-decoration: underline;
+}

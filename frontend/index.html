@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResuMate AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>ResuMate AI</h1>
+        </div>
+        <div class="actions">
+            <button class="menu-toggle" id="menu-toggle">
+                <i class='bx bx-menu'></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Navigation Drawer -->
+    <div class="nav-drawer" id="nav-drawer">
+        <ul>
+            <li><a href="index.html"><i class='bx bx-home'></i> Home</a></li>
+            <li><a href="login.html"><i class='bx bx-log-in-circle'></i> Login</a></li>
+            <li><a href="#"><i class='bx bx-log-out'></i> Logout</a></li>
+            <li><a href="register.html"><i class='bx bx-user-plus'></i> Register</a></li>
+            <li><a href="#"><i class='bx bx-info-circle'></i> About Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Analyze Your Resume with ResuMate AI</h1>
+            <p>Upload your resume and get actionable insights to improve it.</p>
+            <form id="upload-form" class="file-upload">
+                <label for="resume-file">
+                    <i class='bx bx-cloud-upload'></i>
+                    Upload Your Resume
+                </label>
+                <input type="file" id="resume-file" accept=".pdf,.doc,.docx" required>
+            </form>
+        </div>
+    </header>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <i class='bx bx-upload'></i>
+                <h3>Upload</h3>
+                <p>Select your resume file or drag and drop it.</p>
+            </div>
+            <div class="step">
+                <i class='bx bx-analyse'></i>
+                <h3>Analyze</h3>
+                <p>Our AI will analyze your resume and provide feedback.</p>
+            </div>
+            <div class="step">
+                <i class='bx bx-check-circle'></i>
+                <h3>Improve</h3>
+                <p>Use the insights to improve your resume and land your dream job.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Results Section -->
+<section class="analysis-results" id="analysis-results">
+    <h2>Analysis Results</h2>
+    <div id="results-container">
+        <p>Upload a resume to see the analysis results.</p>
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
